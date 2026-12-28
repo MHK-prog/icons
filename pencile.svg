@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 92 92">
+  <polygon style="stroke-width: 6px; stroke-linejoin: round; stroke-linecap: round; stroke: rgb(26, 54, 79); fill: rgb(102, 174, 245);" points="5.138 88.326 9.86 63.804 28.538 83.448"/>
+  <polygon style="stroke-width: 6px; stroke-linejoin: round; stroke-linecap: round; stroke: rgb(26, 54, 79); fill: rgb(250, 184, 59);" points="9.796 63.755 28.883 83.187 77.368 33.265 58.423 13.431"/>
+  <path style="stroke-width: 6px; stroke-linejoin: round; stroke-linecap: round; stroke: rgb(26, 54, 79); fill: rgb(102, 174, 245);" d="M 58.472 13.339 L 66.633 5.501 C 69.458 2.764 75.484 3.943 77.262 5.501 L 85.608 14.657 C 87.572 16.957 87.297 22.53 85.798 24.948 L 77.34 33.251 L 58.472 13.339 Z"/>
+</svg>

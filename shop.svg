@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 92 92">
+  <polyline style="fill: none; stroke-width: 5px; stroke-linejoin: round; stroke-linecap: round; stroke: rgb(4, 38, 95);" points="8.442 11.229 17.669 11.229 29.863 55.225"/>
+  <path style="fill: none; stroke-width: 5px; stroke-linejoin: round; stroke-linecap: round; stroke: rgb(4, 38, 95);" d="M 29.534 22.104 L 72.541 21.94 C 80.086 21.371 76.507 28.321 70.564 54.895 L 32.17 55.225 C 24.498 55.221 24.372 66.435 32.5 66.43 L 70.729 66.101"/>
+  <polyline style="fill: none; stroke-width: 5px; stroke-linejoin: round; stroke-linecap: round; stroke: rgb(4, 38, 95);" points="35.619 32.156 39.421 44.668"/>
+  <polyline style="fill: none; stroke-width: 5px; stroke-linejoin: round; stroke-linecap: round; stroke: rgb(4, 38, 95);" points="50.131 31.662 50.131 43.844"/>
+  <polyline style="fill: none; stroke-width: 5px; stroke-linejoin: round; stroke-linecap: round; stroke: rgb(4, 38, 95);" points="63.973 31.826 61.501 44.339"/>
+  <ellipse style="fill: none; stroke-width: 4px; stroke: rgb(4, 38, 95);" cx="33.726" cy="78.863" rx="5" ry="5"/>
+  <ellipse style="fill: none; stroke-width: 4px; stroke: rgb(4, 38, 95);" cx="64.726" cy="78.863" rx="5" ry="5"/>
+</svg>

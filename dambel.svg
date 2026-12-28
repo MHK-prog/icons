@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 92 92">
+  <g style="transform-origin: 45.6px 45.6165px;" transform="matrix(0.875943, -0.875989, 0.875989, 0.875943, 0.400003, 0.3835)">
+    <rect x="27.742" y="40.417" width="35.715" height="11.091" style="stroke-width: 3px; stroke: rgb(16, 47, 74); fill: rgb(163, 179, 186);"/>
+    <g>
+      <rect x="-75.863" y="23.938" width="12.239" height="43.357" style="fill: rgb(100, 175, 241); stroke: rgb(16, 47, 74); stroke-width: 3px;" rx="5.176" ry="5.176" transform="matrix(-1, 0, 0, 1, 0, 0)"/>
+      <rect x="-83.453" y="34.037" width="7.567" height="24.303" style="fill: rgb(100, 175, 241); stroke: rgb(16, 47, 74); stroke-width: 3px;" rx="3.327" ry="3.327" transform="matrix(-1, 0, 0, 1, 0, 0)"/>
+      <rect x="15.337" y="23.938" width="12.239" height="43.357" style="fill: rgb(100, 175, 241); stroke: rgb(16, 47, 74); stroke-width: 3;" rx="5.176" ry="5.176"/>
+      <rect x="-87.576" y="41.305" width="4.148" height="9.339" style="fill: rgb(100, 175, 241); stroke: rgb(16, 47, 74); stroke-width: 3px;" rx="1.941" ry="1.941" transform="matrix(-1, 0, 0, 1, 0, 0)"/>
+      <rect x="7.747" y="34.037" width="7.567" height="24.303" style="fill: rgb(100, 175, 241); stroke: rgb(16, 47, 74); stroke-width: 3;" rx="3.327" ry="3.327"/>
+      <rect x="3.624" y="41.305" width="4.148" height="9.339" style="fill: rgb(100, 175, 241); stroke: rgb(16, 47, 74); stroke-width: 3;" rx="1.941" ry="1.941"/>
+    </g>
+  </g>
+</svg>

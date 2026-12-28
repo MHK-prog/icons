@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 92 92">
+  <g>
+    <path d="M 55.852 87.002 L 40.06 87.002 L 40.06 27.485 Q 31.405 35.578 19.659 39.456 L 19.659 25.125 Q 25.841 23.101 33.091 17.453 Q 40.341 11.805 43.038 4.274 L 55.852 4.274 Z" style="fill: rgb(251, 228, 118); stroke: rgb(7, 39, 90); stroke-linecap: round; stroke-linejoin: round; stroke-width: 5px; text-wrap-mode: nowrap;"/>
+    <path d="M 61.977 51.43 C 61.801 44.85 74.017 44.206 74.321 51.43 L 74.321 61.622 L 85.069 61.622 C 91.844 62.159 91.301 73.92 85.069 74.123 L 74.321 74.123 L 74.321 84.315 C 74.07 90.718 62.337 91.068 61.977 84.315 L 61.977 74.123 L 52.254 74.123 C 45.18 74.123 45.18 61.622 52.254 61.622 L 61.977 61.622 L 61.977 51.43 Z" style="stroke-linejoin: round; stroke-linecap: round; stroke: rgb(2, 38, 95); fill: rgb(130, 190, 249); stroke-width: 4px;"/>
+  </g>
+</svg>

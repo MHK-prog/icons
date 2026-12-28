@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 92 92">
+  <path d="M 33.961 14 C 33.617 1.189 57.446 -0.061 58.039 14 L 58.039 33.835 L 79 33.835 C 92.215 34.881 91.153 57.771 79 58.165 L 58.039 58.165 L 58.039 78 C 57.547 90.461 34.663 91.142 33.961 78 L 33.961 58.165 L 15 58.165 C 1.203 58.165 1.203 33.835 15 33.835 L 33.961 33.835 L 33.961 14 Z" style="stroke-width: 7px; stroke-linejoin: round; stroke-linecap: round; stroke: rgb(2, 38, 95); fill: rgb(130, 190, 249);"/>
+</svg>

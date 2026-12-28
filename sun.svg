@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 92 92">
+  <ellipse style="stroke: rgb(210, 180, 0); fill: rgb(247, 230, 36);" cx="46" cy="46" rx="13" ry="13"/>
+  <rect x="8.982" y="44.125" width="22.48" height="3.746" style="stroke: rgb(210, 180, 0); fill: rgb(247, 230, 36);" rx="2" ry="2"/>
+  <rect x="60.502" y="44.123" width="22.48" height="3.751" style="stroke: rgb(210, 180, 0); fill: rgb(247, 230, 36);" rx="2" ry="2"/>
+  <rect x="6.072" y="41.214" width="22.48" height="3.746" style="transform-box: fill-box; transform-origin: 50% 50%; stroke: rgb(210, 180, 0); fill: rgb(247, 230, 36);" rx="2" ry="2" transform="matrix(0, 1, -1, 0, 28.671144, -22.847235)"/>
+  <rect x="57.591" y="41.212" width="22.48" height="3.751" style="transform-box: fill-box; transform-origin: 50% 50%; stroke: rgb(210, 180, 0); fill: rgb(247, 230, 36);" rx="2" ry="2" transform="matrix(0, 1, -1, 0, -22.848374, 28.671246)"/>
+  <rect x="6.072" y="41.214" width="22.48" height="3.746" style="stroke-width: 1; transform-origin: 17.312px 43.088px; stroke: rgb(210, 180, 0); fill: rgb(247, 230, 36);" rx="2" ry="2" transform="matrix(-0.707107, 0.707107, -0.707107, -0.707107, 46.885086, -15.302805)"/>
+  <rect x="57.591" y="41.212" width="22.48" height="3.751" style="stroke-width: 1; transform-origin: 68.832px 43.089px; stroke: rgb(210, 180, 0); fill: rgb(247, 230, 36);" rx="2" ry="2" transform="matrix(-0.707107, 0.707107, -0.707107, -0.707107, -41.063978, 21.125671)"/>
+  <rect x="6.072" y="41.214" width="22.48" height="3.746" style="stroke-width: 1; transform-origin: 17.312px 43.088px; stroke: rgb(210, 180, 0); fill: rgb(247, 230, 36);" rx="2" ry="2" transform="matrix(-0.707107, -0.707107, 0.707107, -0.707107, 46.885099, 21.12858)"/>
+  <rect x="57.591" y="41.212" width="22.48" height="3.751" style="stroke-width: 1; transform-origin: 68.832px 43.089px; stroke: rgb(210, 180, 0); fill: rgb(247, 230, 36);" rx="2" ry="2" transform="matrix(-0.707107, -0.707107, 0.707107, -0.707107, -41.063316, -15.302415)"/>
+</svg>

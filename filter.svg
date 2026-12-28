@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 92 92" xmlns:bx="https://boxy-svg.com">
+  <defs>
+    <bx:guide x="124.16" y="-10.113" angle="0"/>
+  </defs>
+  <path style="stroke-width: 6px; stroke-linecap: round; stroke-linejoin: round; fill: rgb(185, 159, 236); stroke: rgb(25, 45, 66);" d="M 9.89 5.625 L 81.034 5.659 C 87.486 5.62 88.75 10.361 87.275 13.706 L 55.876 52.104 L 55.055 77.068 L 43.879 84.88 C 41.173 86.928 36.253 87.559 36.089 81.573 L 35.839 51.775 L 4.47 14.329 C 2.392 10.255 4.869 5.762 9.89 5.625 Z"/>
+</svg>

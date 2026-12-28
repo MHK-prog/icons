@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <g>
+    <polygon points="17 0 66.7 440 257 512 257 0" style="stroke-width: 1; fill: rgb(237, 187, 9);" id="object-0"/>
+    <polygon points="255 512 304.7 72 495 0 495 512" style="stroke-width: 1; transform-box: fill-box; transform-origin: 50% 50%; fill: rgb(237, 187, 9);" id="polygon-1" transform="matrix(-1, 0, 0, -1, -0.00001, 0)"/>
+  </g>
+  <polygon points="287 480 330.489 95 496.998 32 496.998 480" style="stroke-width: 1; transform-origin: 376px 256px; fill: rgb(255, 216, 56);" id="polygon-2" transform="matrix(-1, 0, 0, -1, 0.000009, 0)"/>
+  <g transform="matrix(1, 0, 0, 1, 0, -4)" style="">
+    <rect x="370" y="35" width="30" height="30" style="fill: rgb(237, 187, 9);"/>
+    <rect x="400" y="65" width="30" height="30" style="fill: rgb(237, 187, 9);"/>
+    <rect x="370" y="95" width="30" height="30" style="fill: rgb(237, 187, 9);"/>
+    <rect x="400" y="125" width="30" height="30" style="fill: rgb(237, 187, 9);"/>
+  </g>
+  <g style="" transform="matrix(1, 0, 0, 1, 16, 20.000002)">
+    <g>
+      <polygon points="211.81 135.261 167.386 135.261 63.727 332.705 108.151 332.705" fill="#ffffff" style="stroke-width: 1;" id="object-1"/>
+      <rect x="138.211" y="346.76" width="120.934" height="39.489" fill="#ffffff" style="stroke-width: 1; transform-box: fill-box; transform-origin: 50% 50%;" transform="matrix(1, 0, -0.560715, 1, -64.610567, -53.544437)" id="object-2"/>
+      <rect x="138.211" y="346.76" width="120.934" height="39.489" fill="#ffffff" style="stroke-width: 1; transform-origin: 198.678px 366.505px;" transform="matrix(1, 0, -0.560715, 1, -58.614724, -211.392715)" id="object-4"/>
+    </g>
+    <g id="letter-i" transform="matrix(1.398555, 0, 0, 1.234021, -93.121269, -79.45829)" fill="#ffffff" style="">
+      <rect x="225" y="175" width="30" height="160"/>
+    </g>
+    <g style="" transform="matrix(1.234021, 0, 0, 1.234021, -65.632736, -53.544342)" id="object-3">
+      <rect x="281" y="154" width="30" height="160" fill="#ffffff" style="stroke-width: 1;"/>
+      <rect x="310" y="154" width="71" height="30" fill="#ffffff" style="stroke-width: 1;"/>
+      <rect x="351" y="183" width="30" height="44" fill="#ffffff" style="stroke-width: 1;"/>
+      <rect x="309" y="224" width="72" height="30" fill="#ffffff" style="stroke-width: 1;"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 92 92">
+  <path d="M 46 19.5 C 77 19.3 89 42 89 45.999 C 89 50 77 72.5 46 72.499 C 16 72.5 3 50 3 45.999 C 3 42 16 20 46 19.5 Z" style="stroke: rgb(0, 0, 0); stroke-linejoin: round; stroke-linecap: round; stroke-width: 5px; fill: rgb(255, 255, 255);"/>
+  <g style="">
+    <ellipse style="fill: rgb(31, 136, 225);" cx="45.801" cy="46" rx="21" ry="21"/>
+    <ellipse style="fill: rgb(15, 46, 73); stroke-width: 1;" cx="46" cy="46" rx="9" ry="9"/>
+    <ellipse style="fill: rgb(241, 252, 253);" cx="53" cy="39.5" rx="5" ry="5"/>
+  </g>
+</svg>

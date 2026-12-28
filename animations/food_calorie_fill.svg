@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="92" height="110" viewBox="0 0 92 110" role="img" aria-labelledby="title description" data-calorie-percent="68">
+  <title id="title">پیشرفت کالری با آیکون گوشت</title>
+  <desc id="description">گوشت نارنجی به اندازهٔ درصد کالری روزانه پر می‌شود. مقدار نمونه ۶۸ درصد است.</desc>
+  <defs>
+    <linearGradient id="calorie-fill-color" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffb52e"/>
+      <stop offset="1" stop-color="#ef7b16"/>
+    </linearGradient>
+    <clipPath id="meat-shape">
+      <path d="M 33.111 68.979 L 24.599 60.128 C 21.594 57.62 31.473 54.356 30.557 49.402 C 33.056 7.946 61.457 7.726 73.457 20.292 C 85.553 32.958 81.179 61.377 44.176 61.659 C 38.181 64.046 36.838 71.959 33.111 68.979 Z"/>
+    </clipPath>
+  </defs>
+  <style>
+    #calorie-level { transform: translate(0, var(--calorie-target-y, 27.52px)); transform-box: view-box; animation: calorie-fill-rise .9s cubic-bezier(.2,.7,.2,1) both; }
+    #calorie-wave { animation: calorie-wave-drift 2.8s ease-in-out infinite alternate; }
+    @keyframes calorie-fill-rise { from { transform: translate(0, 69px); } to { transform: translate(0, var(--calorie-target-y, 27.52px)); } }
+    @keyframes calorie-wave-drift { from { transform: translateX(-5px); } to { transform: translateX(3px); } }
+    @media (prefers-reduced-motion: reduce) { #calorie-level, #calorie-wave { animation: none; } }
+  </style>
+
+  <!-- استخوان: همان لایهٔ ثابت آیکون اصلی -->
+  <g id="bone">
+    <path fill="#fbdfc9" d="M 61.105 37.739 L 28.201 70.851 C 32.327 80.822 19.919 86.51 18.838 74.767 C 8.028 74.81 11.36 62.221 22.412 64.723 C 51.754 35.415 54.977 31.95 54.977 31.95 C 52.475 20.898 65.064 17.566 65.021 28.376 C 76.764 29.457 71.076 41.865 61.105 37.739 Z"/>
+    <path fill="#d9bba5" d="M 61.105 37.53 L 28.201 70.851 C 31.472 78.755 24.249 84.072 20.618 80.044 C 26.092 81.702 26.215 74.292 26.52 70.229 C 26.768 66.921 60.435 35.554 60.435 35.554 C 62.15 37.269 70.016 36.854 71.22 34.611 C 71.555 35.952 66.485 40.529 61.105 37.53 Z"/>
+  </g>
+
+  <!-- بخش روشن، هنوز پرنشده -->
+  <path id="meat-base" fill="#f8e8d4" d="M 33.111 68.979 L 24.599 60.128 C 21.594 57.62 31.473 54.356 30.557 49.402 C 33.056 7.946 61.457 7.726 73.457 20.292 C 85.553 32.958 81.179 61.377 44.176 61.659 C 38.181 64.046 36.838 71.959 33.111 68.979 Z"/>
+
+  <!-- سطح نارنجی با درصد بالا می‌آید و با فرم گوشت بریده می‌شود -->
+  <g clip-path="url(#meat-shape)">
+    <g id="calorie-level">
+      <path id="calorie-wave" fill="url(#calorie-fill-color)" d="M-20 0 Q-10-4 0 0 T20 0 T40 0 T60 0 T80 0 T100 0 T120 0 V100 H-20 Z"/>
+    </g>
+  </g>
+
+  <!-- سایه و جزئیات روی سطح پرشدن -->
+  <path fill="#a95420" fill-opacity=".20" d="M 32.941 68.979 C 28.806 65.461 29.605 65.136 34.84 60.567 C 42.743 53.668 46.106 56.573 55.241 53.488 C 57.167 52.838 63.041 50.298 65.756 47.434 C 68.464 44.577 70.499 43.16 71.584 37.315 C 72.185 34.081 72.342 31.431 72.615 28.153 C 72.796 25.983 71.868 18.704 71.868 18.704 C 71.868 18.704 74.901 21.775 75.529 22.942 C 76.502 24.75 77.419 25.571 78.11 27.504 C 80.158 33.231 79.578 40.603 77.226 45.65 C 73.687 53.242 65.198 58.258 57.114 60.127 C 52.657 61.158 49.092 61.399 44.857 61.829 C 39.179 62.406 36.958 72.397 32.941 68.979 Z"/>
+  <text id="calorie-label" x="46" y="101" fill="#70411e" font-family="Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle">۶۸٪</text>
+
+</svg>

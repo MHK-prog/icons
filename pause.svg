@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 92 92">
+  <ellipse style="stroke-width: 5px; fill: rgb(254, 187, 75); stroke: rgb(22, 45, 71);" cx="46" cy="46" rx="42" ry="42"/>
+  <polyline style="fill: none; stroke-linecap: round; stroke-linejoin: round; stroke-width: 11px; stroke: rgb(22, 45, 71);" points="35.385 31.636 35.195 59.741"/>
+  <polyline style="fill: none; stroke-linecap: round; stroke-linejoin: round; stroke-width: 11px; stroke: rgb(22, 45, 71);" points="56.385 31.636 56.195 59.741"/>
+</svg>

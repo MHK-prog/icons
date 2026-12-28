@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 92 92">
+  <g style="" transform="matrix(1, 0, 0, 1, 0.000002, 0.000004)">
+    <polyline style="fill: none; stroke-linejoin: round; stroke-linecap: round; stroke: rgb(24, 46, 68); stroke-width: 10px;" points="5.5 15 86.5 15"/>
+    <polyline style="fill: none; stroke-linejoin: round; stroke-linecap: round; stroke: rgb(24, 46, 68); stroke-width: 10px;" points="5.5 46 86.5 46"/>
+    <polyline style="fill: none; stroke-linejoin: round; stroke-linecap: round; stroke: rgb(24, 46, 68); stroke-width: 10px;" points="5.5 77 86.5 77"/>
+  </g>
+  <path style="stroke: rgb(7, 39, 90); stroke-linejoin: round; stroke-linecap: round; fill: rgb(251, 228, 118); transform-box: fill-box; transform-origin: 50% 50%; stroke-width: 5px;" d="M 71.67 54.478 C 71.507 54.478 44.58 54.545 44.378 54.617 C 38.22 56.902 37.648 66.484 44.661 69.182 L 71.244 69.748 L 65.447 75.688 C 61.81 81.114 69.926 88.864 74.639 83.746 L 91.326 67.062 C 91.818 66.831 96.053 61.249 91.467 56.456 L 75.488 40.48 C 71.248 35.337 60.768 41.525 66.297 48.398 L 71.67 54.478 Z" transform="matrix(0, -1, 1, 0, 0.000009, 0.000003)"/>
+</svg>

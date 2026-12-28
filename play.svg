@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 92 92" xmlns:bx="https://boxy-svg.com">
+  <ellipse style="stroke-width: 7px; fill: rgb(71, 192, 135); stroke: rgb(24, 50, 72);" cx="46" cy="46" rx="42" ry="42"/>
+  <path d="M 87.627 39.027 Q 93.545 29.806 99.463 39.027 L 110.388 56.051 Q 116.306 65.272 104.47 65.272 L 82.62 65.272 Q 70.784 65.272 76.702 56.051 Z" bx:shape="triangle 70.784 29.806 45.522 35.466 0.5 0.26 1@d65119ff" style="fill: rgb(248, 253, 252); transform-box: fill-box; transform-origin: 50% 50%;" transform="matrix(0.000001, 1, -1, 0.000001, -44.544994, -3.844253)"/>
+</svg>

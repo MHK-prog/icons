@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 92 92" xmlns:bx="https://boxy-svg.com">
+  <g>
+    <g>
+      <rect x="3.128" y="24.843" width="69.424" height="30.71" style="stroke-width: 5px; stroke-linejoin: round; stroke-linecap: round; fill: rgb(105, 179, 254); stroke: rgb(32, 51, 83); transform-box: fill-box; transform-origin: 50% 50%;" rx="7" ry="7" transform="matrix(0.933581, -0.358367, 0.358367, 0.933581, 2.637493, -10.909509)"/>
+      <rect x="3.636" y="24.843" width="80.691" height="62.646" style="stroke-width: 5px; stroke-linejoin: round; stroke-linecap: round; fill: rgb(105, 179, 254); stroke: rgb(32, 51, 83);" rx="7" ry="7"/>
+    </g>
+    <g style="">
+      <path style="stroke-width: 5px; stroke-linejoin: round; stroke-linecap: round; stroke: rgb(32, 51, 83); fill: rgb(255, 255, 255);" d="M 70 48 H 85 A 3 3 0 0 1 88 51 V 63 A 3 3 0 0 1 85 66 H 70 A 8 8 0 0 1 62 58 V 56 A 8 8 0 0 1 70 48 Z" bx:shape="rect 62 48 26 18 0 8 8 0 3 3 0 3 3 0 8 8 2@bd654304"/>
+      <ellipse style="fill: rgb(32, 51, 83);" cx="71.5" cy="57" rx="4.5" ry="4.5"/>
+      <polygon style="fill: none; stroke: rgb(0, 0, 0); stroke-linecap: round; stroke-width: 0px;" points="88.244 46.633 88.414 66.039 58.452 64.508 58.963 47.314"/>
+    </g>
+  </g>
+</svg>

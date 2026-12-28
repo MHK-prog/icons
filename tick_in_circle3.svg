@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 92 92">
+  <g transform="matrix(1.30303, 0, 0, 1.30303, -29.808996, 37.097694)" style="">
+    <ellipse style="stroke-linejoin: round; stroke-linecap: round; stroke-width: 3.11111px; stroke: rgb(7, 39, 90); fill: rgb(75, 208, 29);" cx="43.179" cy="21.832" rx="18" ry="18"/>
+    <polyline style="fill: none; stroke-linejoin: round; stroke-linecap: round; stroke: rgb(255, 255, 255); stroke-width: 4.44444px;" points="34.908 23.3 39.991 28.313 52.095 15.781"/>
+  </g>
+  <g transform="matrix(1.30303, 0, 0, 1.30303, -10.263556, -1.993214)" style="">
+    <ellipse style="stroke-linejoin: round; stroke-linecap: round; stroke-width: 3.11111px; stroke: rgb(7, 39, 90); fill: rgb(75, 208, 29);" cx="43.179" cy="21.832" rx="18" ry="18"/>
+    <polyline style="fill: none; stroke-linejoin: round; stroke-linecap: round; stroke: rgb(255, 255, 255); stroke-width: 4.44444px;" points="34.908 23.3 39.991 28.313 52.095 15.781"/>
+  </g>
+  <g transform="matrix(1.30303, 0, 0, 1.30303, 9.281914, 37.097694)" style="">
+    <ellipse style="stroke-linejoin: round; stroke-linecap: round; stroke-width: 3.11111px; stroke: rgb(7, 39, 90); fill: rgb(75, 208, 29);" cx="43.179" cy="21.832" rx="18" ry="18"/>
+    <polyline style="fill: none; stroke-linejoin: round; stroke-linecap: round; stroke: rgb(255, 255, 255); stroke-width: 4.44444px;" points="34.908 23.3 39.991 28.313 52.095 15.781"/>
+  </g>
+</svg>

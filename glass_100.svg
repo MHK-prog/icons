@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 92 92" xmlns:bx="https://boxy-svg.com">
+  <g transform="matrix(1, 0, 0, 1, -0.421001, 2.267746)">
+    <g id="glass">
+      <ellipse style="stroke: rgb(0, 0, 0); fill: none;" cx="46.421" cy="57.683" rx="12.044" ry="1.618"/>
+      <path style="fill: none; stroke: rgb(0, 0, 0);" d="M 34.377 57.683 L 38.934 84.263 C 40.103 86.222 52.795 86.222 54.007 84.263 L 58.465 57.683"/>
+      <path d="M 40.92 79.685 C 43.014 81.96 49.395 81.96 51.92 79.834" style="fill: none; stroke: rgb(0, 0, 0); stroke-linejoin: round; stroke-linecap: round; stroke-width: 0.5px;"/>
+    </g>
+    <g transform="matrix(1, 0, 0, 1, -0.000001, 0.115179)" id="water">
+      <path style="fill: rgb(17, 200, 252);" d="M 37.891 68.434 C 39.473 76.719 39.71 76.719 40.813 79.426 C 41.729 81.674 50.976 81.458 52.094 79.426 C 53.583 76.719 53.343 76.719 55.134 68.502"/>
+      <ellipse style="fill: rgb(56, 224, 254);" cx="46.552" cy="68.387" rx="8.613" ry="1.522"/>
+    </g>
+    <path style="fill: rgba(254, 254, 254, 0.35);" d="M 35.489 56.284 H 38.27 A 0 0 0 0 1 38.27 56.284 V 73.071 A 1.391 2.678 0 0 1 36.879 75.749 H 36.88 A 1.391 2.678 0 0 1 35.489 73.071 V 56.284 A 0 0 0 0 1 35.489 56.284 Z" bx:shape="rect 35.489 56.284 2.781 19.465 0 0 0 0 0 0 0 2.678 2.678 0 2.678 2.678 2@598a24ed" transform="matrix(1, 0, 0.133015, 1, -4.426062, 3.388029)"/>
+  </g>
+</svg>

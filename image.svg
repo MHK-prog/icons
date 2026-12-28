@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 92 92">
+  <g>
+    <rect x="6" y="16" width="80" height="60" style="stroke-width: 5px; stroke: rgb(7, 39, 90); fill: rgb(132, 200, 179);" rx="5" ry="5"/>
+    <g>
+      <polygon style="stroke-linecap: round; stroke-linejoin: round; stroke-width: 5px; fill: rgb(186, 218, 85); stroke: rgb(7, 39, 90);" points="35.868 76 56.791 51.478 81.91 76"/>
+      <polygon style="stroke-linecap: round; stroke-linejoin: round; stroke-width: 5px; fill: rgb(186, 218, 85); stroke: rgb(7, 39, 90);" points="10.028 76 33.513 46 61.709 76"/>
+    </g>
+    <ellipse style="fill: rgb(216, 185, 0); stroke: rgb(7, 39, 90);" cx="66.542" cy="32.788" rx="7.653" ry="7.331"/>
+  </g>
+</svg>

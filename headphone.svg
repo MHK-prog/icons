@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 92 92" xmlns:bx="https://boxy-svg.com">
+  <path style="stroke-width: 5px; stroke-linecap: round; stroke-linejoin: round; fill: rgb(114, 190, 253); stroke: rgb(6, 49, 91);" d="M 71.566 35.716 C 68.212 8.26 23.992 8.751 21.355 35.957 C 21.382 35.93 11.334 36.68 10.914 37.1 C 14.775 -5.476 76.72 -5.688 81.44 37.264 C 79.751 36.671 81.469 37.377 71.566 35.716 Z"/>
+  <rect x="40.739" y="77.306" width="18.291" height="11.37" style="stroke-width: 5px; stroke-linejoin: round; stroke-linecap: round; fill: rgb(114, 190, 253); stroke: rgb(6, 49, 91);" rx="5" ry="5"/>
+  <path style="stroke-width: 5px; stroke-linejoin: round; stroke-linecap: round; stroke: rgb(6, 49, 91); fill: none;" d="M 59.689 81.92 C 66.714 80.45 75.758 73.266 76.166 68.078"/>
+  <path style="fill: rgb(114, 190, 253); stroke: rgb(6, 49, 91); stroke-width: 5px; stroke-linejoin: round; stroke-linecap: round;" d="M 72.966 35.286 H 76.999 A 10.034 12 0 0 1 87.033 47.286 V 54.714 A 10.034 12 0 0 1 76.999 66.714 H 72.966 A 6 6 0 0 1 66.966 60.714 V 41.286 A 6 6 0 0 1 72.966 35.286 Z" bx:shape="rect 66.966 35.286 20.067 31.428 0 6 6 0 12 12 0 12 12 0 6 6 2@15dfb3d0"/>
+  <path style="fill: rgb(114, 190, 253); stroke: rgb(6, 49, 91); stroke-width: 5px; stroke-linejoin: round; stroke-linecap: round;" d="M -18.518 34.964 H -14.484 A 10.034 12 0 0 1 -4.451 46.964 V 54.392 A 10.034 12 0 0 1 -14.484 66.392 H -18.518 A 6 6 0 0 1 -24.518 60.392 V 40.964 A 6 6 0 0 1 -18.518 34.964 Z" bx:shape="rect -24.518 34.964 20.067 31.428 0 6 6 0 12 12 0 12 12 0 6 6 2@cea54fba" transform="matrix(-1, 0, 0, 1, 0, 0)"/>
+</svg>

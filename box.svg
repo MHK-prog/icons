@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 94.051 82.617" xmlns:bx="https://boxy-svg.com">
+  <g>
+    <rect x="3.344" y="3.718" width="85.561" height="19.843" style="stroke-width: 6px; fill: rgb(185, 162, 234); stroke: rgb(7, 39, 90);" rx="5.279" ry="5.279"/>
+    <path style="stroke-width: 6; fill: rgb(185, 162, 234); stroke: rgb(7, 39, 90);" d="M 8.441 23.834 H 83.99 A 0 0 0 0 1 83.99 23.834 V 71.53 A 5.279 5.279 0 0 1 78.711 76.809 H 13.72 A 5.279 5.279 0 0 1 8.441 71.53 V 23.834 A 0 0 0 0 1 8.441 23.834 Z" bx:shape="rect 8.441 23.834 75.549 52.975 0 0 0 0 0 0 0 5.279 5.279 0 5.279 5.279 2@f087f238"/>
+    <rect x="31.561" y="37.67" width="29.127" height="8.92" style="stroke-width: 5px; fill: rgb(255, 255, 255); stroke: rgb(7, 39, 90);" rx="5.279" ry="5.279"/>
+  </g>
+</svg>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 92 92" xmlns:bx="https://boxy-svg.com">
+  <defs>
+    <bx:guide x="124.16" y="-10.113" angle="0"/>
+  </defs>
+  <path d="M 34.12202 18.92612 Q 46.2995 -1.759 58.47698 18.92612 L 84.86152 63.74388 Q 97.039 84.429 72.68404 84.429 L 19.91496 84.429 Q -4.44 84.429 7.73748 63.74388 Z" bx:shape="triangle -4.44 -1.759 101.479 86.188 0.5 0.24 1@a27a2ce9" style="stroke-width: 5px; stroke-linecap: round; stroke-linejoin: round; fill: rgb(254, 170, 71); stroke: rgb(28, 46, 57);"/>
+  <rect x="42.743" y="31.109" width="7" height="30" style="fill: rgb(28, 47, 57);" rx="4" ry="4"/>
+  <rect x="42.161" y="64.69" width="8" height="8" style="fill: rgb(28, 47, 57);" rx="10" ry="10"/>
+</svg>

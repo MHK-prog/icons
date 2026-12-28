@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 92 92">
+  <g transform="matrix(2.25, 0, 0, 2.25, -51.153202, -3.12276)" style="">
+    <ellipse style="stroke-linejoin: round; stroke-linecap: round; stroke-width: 3.11111px; stroke: rgb(7, 39, 90); fill: rgb(208, 29, 29);" cx="43.179" cy="21.832" rx="18" ry="18"/>
+    <path d="M 36.303 28.709 L 36.303 28.708 L 43.179 21.832 L 43.18 21.833 L 36.303 28.709 Z M 50.421 14.59 L 43.18 21.833 L 43.179 21.832 L 50.421 14.59 Z M 50.513 29.166 L 50.513 29.165 L 43.18 21.833 L 43.179 21.833 L 50.513 29.166 Z M 35.847 14.499 L 43.179 21.832 L 35.847 14.499 Z" style="fill: none; stroke-linejoin: round; stroke-linecap: round; stroke: rgb(244, 251, 246); stroke-width: 4.88889px;"/>
+  </g>
+</svg>

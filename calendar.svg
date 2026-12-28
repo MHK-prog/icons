@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 92 92" xmlns:bx="https://boxy-svg.com">
+  <g>
+    <g>
+      <path class="cal-outline bg-body" style="fill: rgb(253, 251, 247); stroke: rgb(30, 41, 59); stroke-linecap: round; stroke-linejoin: round; stroke-width: 4px;" d="M 8 30 H 84 A 0 0 0 0 1 84 30 V 74.157 A 14 14 0 0 1 70 88.157 H 22 A 14 14 0 0 1 8 74.157 V 30 A 0 0 0 0 1 8 30 Z" bx:shape="rect 8 30 76 58.157 0 0 0 0 0 0 0 14 14 0 14 14 2@1fdc5dcb"/>
+      <path class="cal-outline bg-header" d="M 8 24 C 8 16.268 14.268 10 22 10 L 70 10 C 77.732 10 84 16.268 84 24 L 84 30 L 84.001 30.001 L 8 30 Z" style="fill: rgb(248, 113, 113); stroke: rgb(30, 41, 59); stroke-linecap: round; stroke-linejoin: round; stroke-width: 4px;"/>
+    </g>
+    <g style="">
+      <rect class="cal-outline bg-body" x="24" y="4" width="8" height="18" rx="4" style="fill: rgb(253, 251, 247); stroke: rgb(30, 41, 59); stroke-linecap: round; stroke-linejoin: round; stroke-width: 4px;"/>
+      <rect class="cal-outline bg-body" x="60" y="4" width="8" height="18" rx="4" style="fill: rgb(253, 251, 247); stroke: rgb(30, 41, 59); stroke-linecap: round; stroke-linejoin: round; stroke-width: 4px;"/>
+    </g>
+    <g transform="matrix(1, 0, 0, 1, 17.084, 0.985)" style="">
+      <rect class="cal-outline day-default" x="0.916" y="34.015" width="12" height="11" rx="3.5" style="fill: rgb(237, 242, 247); stroke: rgb(30, 41, 59); stroke-linecap: round; stroke-linejoin: round; stroke-width: 2px;"/>
+      <rect class="cal-outline day-default" x="16.916" y="34.015" width="12" height="11" rx="3.5" style="fill: rgb(237, 242, 247); stroke: rgb(30, 41, 59); stroke-linecap: round; stroke-linejoin: round; stroke-width: 2px;"/>
+      <rect class="cal-outline day-default" x="32.916" y="34.015" width="12" height="11" rx="3.5" style="fill: rgb(237, 242, 247); stroke: rgb(30, 41, 59); stroke-linecap: round; stroke-linejoin: round; stroke-width: 2px;"/>
+      <rect class="cal-outline day-muted" x="48.916" y="34.015" width="12" height="11" rx="3.5" style="fill: rgb(203, 213, 225); stroke: rgb(30, 41, 59); stroke-linecap: round; stroke-linejoin: round; stroke-width: 2px;"/>
+      <rect class="cal-outline day-default" x="0.916" y="49.015" width="12" height="11" rx="3.5" style="fill: rgb(237, 242, 247); stroke: rgb(30, 41, 59); stroke-linecap: round; stroke-linejoin: round; stroke-width: 2px;"/>
+      <rect class="cal-outline day-default" x="16.916" y="49.015" width="12" height="11" rx="3.5" style="fill: rgb(237, 242, 247); stroke: rgb(30, 41, 59); stroke-linecap: round; stroke-linejoin: round; stroke-width: 2px;"/>
+      <rect class="cal-outline day-active" x="32.916" y="49.015" width="12" height="11" rx="3.5" style="fill: rgb(239, 68, 68); stroke: rgb(30, 41, 59); stroke-linecap: round; stroke-linejoin: round; stroke-width: 2px;"/>
+      <rect class="cal-outline day-default" x="48.916" y="49.015" width="12" height="11" rx="3.5" style="fill: rgb(237, 242, 247); stroke: rgb(30, 41, 59); stroke-linecap: round; stroke-linejoin: round; stroke-width: 2px;"/>
+      <rect class="cal-outline day-muted" x="0.916" y="64.015" width="12" height="11" rx="3.5" style="fill: rgb(203, 213, 225); stroke: rgb(30, 41, 59); stroke-linecap: round; stroke-linejoin: round; stroke-width: 2px;"/>
+      <rect class="cal-outline day-default" x="16.916" y="64.015" width="12" height="11" rx="3.5" style="fill: rgb(237, 242, 247); stroke: rgb(30, 41, 59); stroke-linecap: round; stroke-linejoin: round; stroke-width: 2px;"/>
+      <rect class="cal-outline day-default" x="32.916" y="64.015" width="12" height="11" rx="3.5" style="fill: rgb(237, 242, 247); stroke: rgb(30, 41, 59); stroke-linecap: round; stroke-linejoin: round; stroke-width: 2px;"/>
+      <rect class="cal-outline day-muted" x="48.916" y="64.015" width="12" height="11" rx="3.5" style="fill: rgb(203, 213, 225); stroke: rgb(30, 41, 59); stroke-linecap: round; stroke-linejoin: round; stroke-width: 2px;"/>
+    </g>
+  </g>
+</svg>

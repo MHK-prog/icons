@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 92 92" xmlns:bx="https://boxy-svg.com">
+  <path style="stroke-width: 5px; stroke: rgb(7, 39, 90); fill: rgb(255, 82, 82);" d="M 21.107 23.962 H 70.893 A 0 0 0 0 1 70.893 23.962 V 82.766 A 5 5 0 0 1 65.893 87.766 H 26.107 A 5 5 0 0 1 21.107 82.766 V 23.962 A 0 0 0 0 1 21.107 23.962 Z" bx:shape="rect 21.107 23.962 49.786 63.804 0 0 0 0 0 0 0 5 5 0 5 5 2@3b280069"/>
+  <rect x="15" y="12.613" width="62" height="11.44" style="stroke-width: 5px; stroke: rgb(7, 39, 90); fill: rgb(255, 82, 82);" rx="5" ry="5"/>
+  <path style="stroke-width: 5px; stroke: rgb(7, 39, 90); fill: none;" d="M 35.5 12.613 C 36.592 0.979 57.092 0.857 56.5 12.613"/>
+  <polyline style="stroke-width: 5px; stroke-linejoin: round; stroke-linecap: round; stroke: rgb(7, 39, 90); fill: rgb(255, 82, 82);" points="32.05 25.609 31.95 67.416"/>
+  <polyline style="stroke-width: 5px; stroke-linejoin: round; stroke-linecap: round; stroke: rgb(7, 39, 90); fill: rgb(255, 82, 82);" points="46.05 25.609 46 73.416"/>
+  <polyline style="stroke-width: 5px; stroke-linejoin: round; stroke-linecap: round; stroke: rgb(7, 39, 90); fill: rgb(255, 82, 82);" points="60.05 25.609 59.95 67.416"/>
+</svg>

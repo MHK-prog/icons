@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 92 92">
+  <path style="stroke-width: 5px; stroke-linejoin: round; stroke-linecap: round; stroke: rgb(6, 43, 81); fill: rgb(90, 178, 255);" d="M 15.782 59.996 L 30.698 59.028 L 35.347 77.818 C 37.139 88.217 21.139 87.724 19.85 80.143 L 15.782 59.996 Z"/>
+  <path style="stroke-linejoin: round; stroke-linecap: round; stroke-width: 5px; stroke: rgb(6, 43, 81); fill: rgb(255, 114, 101);" d="M 22.95 29.195 L 26.049 58.447 L 15.395 58.834 C 1.447 60.125 -0.49 31.262 13.458 29.971 L 22.95 29.195 Z"/>
+  <path style="stroke-linejoin: round; stroke-linecap: round; stroke-width: 5px; stroke: rgb(6, 43, 81); fill: rgb(237, 246, 255);" d="M 22.756 29.195 C 24.412 31.182 55.787 11.066 54.913 10.017 L 60.724 67.358 C 60.815 65.75 26.241 54.566 25.855 57.478 L 22.756 29.195 Z"/>
+  <path style="stroke-linejoin: round; stroke-linecap: round; stroke-width: 5px; stroke: rgb(6, 43, 81); fill: rgb(255, 114, 101);" d="M 55.3 11.954 C 54.525 4.853 65.373 3.432 66.148 10.792 L 71.767 62.902 C 73.575 70.651 61.758 72.782 59.95 65.033 L 55.3 11.954 Z"/>
+  <polyline style="fill: none; stroke-width: 5px; stroke-linecap: round; stroke: rgb(253, 199, 66);" points="78.353 24.159 84.164 18.734"/>
+  <polyline style="fill: none; stroke-width: 5px; stroke-linecap: round; stroke: rgb(253, 199, 66);" points="81.064 38.106 88.619 37.912"/>
+  <polyline style="fill: none; stroke-width: 5px; stroke-linecap: round; stroke: rgb(253, 199, 66);" points="80.677 51.279 87.07 56.509"/>
+</svg>
