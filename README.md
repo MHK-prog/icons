@@ -6,16 +6,12 @@
 
 ### ۱. آدرس مستقیم (URL):
 ```text
-https://cdn.jsdelivr.net/gh/MHK-prog/icons@main/{name}.svg
-```
-*(آدرس بدون کش و خام مستقیم گیت‌هاب):*
-```text
 https://raw.githubusercontent.com/MHK-prog/icons/main/{name}.svg
 ```
 
 ### ۲. تابع جاوااسکریپت:
 ```javascript
-const iconUrl = (name) => `https://cdn.jsdelivr.net/gh/MHK-prog/icons@main/${name}.svg`;
+const iconUrl = (name) => `https://raw.githubusercontent.com/MHK-prog/icons/main/${name}.svg`;
 
 // مثال:
 // img.src = iconUrl('star');
@@ -24,7 +20,7 @@ const iconUrl = (name) => `https://cdn.jsdelivr.net/gh/MHK-prog/icons@main/${nam
 ---
 
 ## 📦 لیست آیکون‌های موجود و معتبر (Valid Icons)
-> همه فایل‌ها با حروف کوچک و پسوند `.svg` در ریشه مخزن قرار دارند. هوش مصنوعی مجاز به حدس زدن هیچ نام دیگری نیست:
+> تمام فایل‌ها با حروف کوچک، پسوند `.svg` و مستقیماً در ریشه مخزن قرار دارند. هوش مصنوعی مجاز به حدس زدن هیچ نام دیگری نیست:
 
 - `star`
 - `plus`
@@ -34,4 +30,4 @@ const iconUrl = (name) => `https://cdn.jsdelivr.net/gh/MHK-prog/icons@main/${nam
 ## 🛑 قوانین حیاتی برای هوش مصنوعی (AI Rules):
 1. **فقط آیکون‌های موجود:** به‌هیچ‌عنوان نام آیکونی را که در لیست بالا نیست حدس نزنید و استفاده نکنید.
 2. **سادگی و اصل KISS:** در فرانت‌اند از متن‌های شلوغ و جملات فانتزی پرهیز شود؛ UI باید متکی بر آیکون و نهایتاً کلمات یک یا دو کلمه‌ای باشد.
-3. **عدم پیچیده‌سازی:** هیچ فایل، وب‌کامپوننت یا متغیر اضافه در CSS برای آیکون‌ها تعریف نکنید؛ لود ساده با تگ `<img>` و تابع `iconUrl(name)` کفایت می‌کند.
+3. **عدم پیچیده‌سازی:** هیچ وب‌کامپوننت، اسکریپت لودر یا متغیر اضافه در CSS برای آیکون‌ها نسازید؛ فقط لود مستقیم با تگ `<img>` و تابع `iconUrl(name)`.
